@@ -28,7 +28,7 @@ Construyo cosas digitales y documento el proceso, aunque todavía no me sienta l
 <table>
   <tr>
     <td align="center"><a href="https://vanazuazo.github.io/proyecto.html?p=portafolio"><img src="assets/top8/portafolio.svg" alt="Este portafolio" width="170"></a></td>
-    <td align="center"><a href="https://vanazuazo.github.io/proyecto.html?p=victor"><img src="assets/top8/victor.svg" alt="Victor, asistente de estaciones" width="170"></a></td>
+    <td align="center"><a href="https://vanazuazo.github.io/proyecto.html?p=victor"><img src="assets/top8/victor.svg" alt="Victor, asistente de productividad" width="170"></a></td>
     <td align="center"><a href="https://vanazuazo.github.io/proyecto.html?p=halloween"><img src="assets/top8/halloween.svg" alt="Halloween Eterno" width="170"></a></td>
     <td align="center"><a href="https://vanazuazo.github.io/proyecto.html?p=mercado"><img src="assets/top8/mercado.svg" alt="Mercado semanal" width="170"></a></td>
   </tr>
